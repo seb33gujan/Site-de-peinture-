@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Artisan Peintre Lalanne Sebastien</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      color: #333;
+      background: #f9f9f9;
+    }
+    header {
+      background: #2c3e50;
+      color: #fff;
+      padding: 2rem 1rem;
+    }
+    header .header-container {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 1rem;
+      max-width: 1000px;
+      margin: auto;
+    }
+    header img {
+      height: 80px;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.2rem;
+    }
+    header p {
+      margin: 0.5rem 0 0;
+      font-size: 1.2rem;
+    }
+    nav {
+      background: #34495e;
+      text-align: center;
+      padding: 0.5rem;
+    }
+    nav a {
+      color: #fff;
+      margin: 0 1rem;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    section {
+      max-width: 1000px;
+      margin: 2rem auto;
+      padding: 1rem;
+    }
+    h2 {
+      border-bottom: 2px solid #2c3e50;
+      padding-bottom: 0.3rem;
+      margin-bottom: 1rem;
+    }
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.5rem;
+    }
+    .service {
+      background: #fff;
+      padding: 1.5rem;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    .service h3 {
+      margin-top: 0;
+      color: #2c3e50;
+    }
+    form {
+      background: #fff;
+      padding: 1.5rem;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      margin-top: 1rem;
+    }
+    form div {
+      margin-bottom: 1rem;
+    }
+    label {
+      font-weight: bold;
+      display: block;
+      margin-bottom: 0.3rem;
+    }
+    input, textarea {
+      width: 100%;
+      padding: 0.7rem;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      font-size: 1rem;
+    }
+    button {
+      background: #2c3e50;
+      color: #fff;
+      padding: 0.8rem 1.5rem;
+      border: none;
+      border-radius: 5px;
+      font-size: 1rem;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #1a242f;
+    }
+    footer {
+      background: #2c3e50;
+      color: #fff;
+      text-align: center;
+      padding: 1rem;
+      margin-top: 2rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="header-container">
+      <img src="logo.jpg" alt="Logo Artisan Peintre Lalanne Sebastien">
+      <div>
+        <h1>Artisan Peintre Lalanne Sebastien</h1>
+        <p>30 ans d’expérience – Travail et matériaux de qualité</p>
+      </div>
+    </div>
+  </header>
+
+  <nav>
+    <a href="#about">À propos</a>
+    <a href="#services">Services</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="about">
+    <h2>À propos</h2>
+    <p>
+      Avec plus de <strong>30 ans d’expérience</strong>, je mets mon savoir-faire au service de vos projets 
+      de peinture et de rénovation. Basé à <strong>Gujan-Mestras</strong>, j’interviens sur tout le 
+      <strong>Bassin d’Arcachon et ses alentours</strong>.  
+      Mon objectif : vous offrir un travail soigné, durable et esthétique grâce à des matériaux de qualité.
+    </p>
+  </section>
+
+  <section id="services">
+    <h2>Prestations</h2>
+    <div class="services">
+      <div class="service">
+        <h3>Peinture intérieure & extérieure</h3>
+        <p>Application soignée de peinture pour murs, plafonds, façades et boiseries.</p>
+      </div>
+      <div class="service">
+        <h3>Pose de revêtements</h3>
+        <p>Revêtements de sols (parquets, sols souples) et revêtements muraux adaptés à vos envies.</p>
+      </div>
+      <div class="service">
+        <h3>Vitrerie & papier peint</h3>
+        <p>Pose de vitres, installation de papiers peints décoratifs pour un intérieur personnalisé.</p>
+      </div>
+      <div class="service">
+        <h3>Enduits décoratifs</h3>
+        <p>Effets modernes ou traditionnels, pour apporter caractère et élégance à vos murs.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>
+      📍 Gujan-Mestras – Bassin d’Arcachon et alentours <br>
+      📞 Téléphone : 06 85 43 84 38 / 05 56 22 93 31 <br>
+      ✉️ Email : <a href="mailto:seblalanne@free.fr">seblalanne@free.fr</a>
+    </p>
+
+    <!-- Formulaire Formspree -->
+    <form action="https://formspree.io/f/abcd1234" method="POST">
+      <div>
+        <label for="name">Nom</label>
+        <input type="text" id="name" name="name" required>
+      </div>
+      <div>
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" required>
+      </div>
+      <div>
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" required></textarea>
+      </div>
+      <button type="submit">Envoyer</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Artisan Peintre Lalanne Sebastien – Tous droits réservés</p>
+  </footer>
+</body>
+</html>
